@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: DoTuanAnh (làm cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): DOTUANANH
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Đỗ Tuấn Anh | 2202603465 | P1–P5 | Làm một mình toàn bộ: hợp đồng, đo, quy lỗi, sửa sản phẩm, cổng sẵn sàng, hồ sơ và demo |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
