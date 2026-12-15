@@ -5,7 +5,7 @@
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| Đỗ Tuấn Anh | 2202603465 | P1–P5 | Làm một mình toàn bộ: hợp đồng, đo, quy lỗi, sửa sản phẩm, cổng sẵn sàng, hồ sơ và demo |
+| Đỗ Tuấn Anh | 2A202603465 | P1–P5 | Làm một mình toàn bộ: hợp đồng, đo, quy lỗi, sửa sản phẩm, cổng sẵn sàng, hồ sơ và demo |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
