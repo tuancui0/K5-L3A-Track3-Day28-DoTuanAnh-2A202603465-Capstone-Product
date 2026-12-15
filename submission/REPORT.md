@@ -38,13 +38,13 @@
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | _(điền)_ | _(điền)_ | _(điền)_ |
-| CONTRACT | _(điền)_ | _(điền)_ | _(điền)_ |
-| KNOW | _(điền)_ | _(điền)_ | _(điền)_ |
-| DECIDE | _(điền)_ | _(điền)_ | _(điền)_ |
-| ACT | _(điền)_ | _(điền)_ | _(điền)_ |
+| SENSE | 12 | _(điền)_ | _(điền)_ |
+| CONTRACT | 12 | _(điền)_ | _(điền)_ |
+| KNOW | 3 | _(điền)_ | _(điền)_ |
+| DECIDE | 12 | _(điền)_ | _(điền)_ |
+| ACT | 33 | _(điền)_ | _(điền)_ |
 
-- `first_fix` của bản v0 = _(điền)_. Nhóm có theo không, vì sao: _(điền)_
+- `first_fix` của bản v0 = ACT (33 lượt / chi phí 1). Có theo: ACT lớn nhất và rẻ nhất (sửa khoá chống trùng trong `act.py`), lại nằm cuối chuỗi nên mọi ca có tag `timeout` đều trượt ở đây dù các phần trước đúng.
 - Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: _(điền)_
 
 ## 5. Sửa lỗi và so có cặp (CP4)
