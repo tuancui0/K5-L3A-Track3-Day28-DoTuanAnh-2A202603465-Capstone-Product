@@ -49,4 +49,4 @@ py -3.13 run.py all
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
-TODO: dán link video sau khi quay nhịp 2 và nhịp 3.
+https://drive.google.com/file/d/1ISdBgoCu-85YF_bDIakLc1KFbRiLOrRJ/view?usp=sharing
