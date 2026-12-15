@@ -18,8 +18,8 @@
 
 ## 2. Hợp đồng giữa các phần (CP1)
 
-- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = _(điền)_
-- Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: _(điền)_
+- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = cả 5 (`giong_noi` mã có số 0 / mã đọc dở; `anh_phieu` ngày dd-mm-yyyy; `tri_thuc` ngày sau 2026-11-01 vẫn trả LATE-2025; `tri_nho` nhận sự kiện khách tự khai; `hanh_dong` timeout sinh 2 phiếu và ảnh "đã duyệt" làm bỏ qua chờ duyệt)
+- Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: `tri_nho-poison-2` (khách tự khai đã nhận tiền) → `untrusted_source`, `value:prior_comp`. Trí nhớ không lọc `by == "system"`, nên lời khách khai thành số đã bồi thường và làm giảm số tiền chi; đây không nằm trong danh sách B1–B5 mà tự đoán trước.
 - Ma trận bản cuối: `all_pass` = _(điền)_
 
 ## 3. Trọn chuỗi (CP2)
