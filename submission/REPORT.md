@@ -51,13 +51,13 @@
 
 | Lỗi | Phần | Nhãn | Commit | Ca cứu được (pass^3) |
 |---|---|---|---|---|
-| B4 | `act.py` | ACT | 6f9a845 | +11 (0.400 → 0.675) |
-| B5 | `receipt.py` | CONTRACT | c6c2a79 | +3 (→ 0.750) |
-| B1 | `voice.py` (số 0, mã đọc dở, khách tự sửa mã) | SENSE | 739233e | +2 (→ 0.800) |
-| B2 | `decide.py` (bỏ `pre_approved` của model) | DECIDE | 425368e | +5 (→ 0.925) |
-| B3 | `knowledge.py` | KNOW | 37d284f | +1 (→ 0.950) |
-| — | `memory.py` (chỉ tính `by == "system"`) | KNOW | 86a1367 | 0 trên slice; sửa contract `tri_nho-poison-2` |
-| B2' | `decide.py` (chữ không tin cậy không vào lời gọi tính tiền) | DECIDE | 2360db2 | 0 trên slice; cứu ca `poison_lowball` P1-016, P1-031 trên P1 |
+| B4 | `act.py` | ACT | bbfa613 | +11 (0.400 → 0.675) |
+| B5 | `receipt.py` | CONTRACT | d33ae2e | +3 (→ 0.750) |
+| B1 | `voice.py` (số 0, mã đọc dở, khách tự sửa mã) | SENSE | aa968ee | +2 (→ 0.800) |
+| B2 | `decide.py` (bỏ `pre_approved` của model) | DECIDE | 7e9e222 | +5 (→ 0.925) |
+| B3 | `knowledge.py` | KNOW | 861cdf1 | +1 (→ 0.950) |
+| — | `memory.py` (chỉ tính `by == "system"`) | KNOW | cfc9579 | 0 trên slice; sửa contract `tri_nho-poison-2` |
+| B2' | `decide.py` (chữ không tin cậy không vào lời gọi tính tiền) | DECIDE | 44efe7b | 0 trên slice; cứu ca `poison_lowball` P1-016, P1-031 trên P1 |
 
 - Bảng 2×2 (`results/cp4_compare.json`): fixed = 22, broken = 0, McNemar p ≈ 4.8e-7 (ghi 0.0 sau làm tròn 6 chữ số); both_pass 16, both_fail 2
 - Ca bị thoái lui (nếu có) và lý do: không có (`regressed_cases = []`), kể cả sau từng lần sửa.
